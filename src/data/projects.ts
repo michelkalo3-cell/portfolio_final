@@ -60,7 +60,7 @@ export const PROJECTS: ProjectItem[] = [
       "Interface marchande complète déployée sur domaine personnalisé avec présentation produits et navigation fluide.",
     tags: ["HTML5", "CSS3", "E-Commerce", "Custom Domain"],
     githubUrl: "https://github.com/michelkalo3-cell/e-commerce",
-    liveUrl: "https://www.melxha.shop",
+    liveUrl: "https://melxha-shop-nu.vercel.app/",
     accentGradient: "from-amber-500/25 via-rose-500/10 to-[#161616]",
   },
   {

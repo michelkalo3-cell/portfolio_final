@@ -1,6 +1,6 @@
 import * as React from "react";
 import emailjs from "@emailjs/browser";
-import { Mail, MapPin, Send } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -55,6 +55,8 @@ export function ContactSection() {
           <div className="mt-8 space-y-4 text-sm text-neutral-300">
             <p className="flex items-center gap-3"><MapPin className="h-4 w-4 text-[#FF8C00]" /> Daloa, Côte d’Ivoire · Remote</p>
             <a className="flex items-center gap-3 hover:text-[#FF8C00]" href="mailto:contact@charamou.dev"><Mail className="h-4 w-4 text-[#FF8C00]" /> contact@charamou.dev</a>
+            <a className="flex items-center gap-3 hover:text-[#FF8C00]" href="tel:+2250508254899"><Phone className="h-4 w-4 text-[#FF8C00]" /> +225 05 08 25 48 99</a>
+            <a className="flex items-center gap-3 hover:text-[#FF8C00]" href="https://wa.me/2250508254899" target="_blank" rel="noopener noreferrer"><MessageCircle className="h-4 w-4 text-[#FF8C00]" /> Écrire sur WhatsApp</a>
           </div>
         </div>
         <form ref={formRef} noValidate onSubmit={handleSubmit} className="space-y-5 rounded-3xl border border-white/10 bg-[#141414] p-6 sm:p-8">
