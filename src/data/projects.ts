@@ -11,6 +11,7 @@ export type ProjectItem = {
   tags: string[];
   githubUrl: string;
   liveUrl?: string;
+  previewImage?: string;
   accentGradient: string;
   featured?: boolean;
 };
@@ -76,6 +77,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["HTML5", "CSS3", "JavaScript", "Vercel"],
     githubUrl: "https://github.com/michelkalo3-cell/richard-kreme",
     liveUrl: "https://richard-kreme.vercel.app",
+    previewImage: "/project-previews/richard-kreme.png",
     accentGradient: "from-sky-500/25 via-indigo-500/10 to-[#161616]",
   },
   {
@@ -91,6 +93,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["HTML", "CSS", "JavaScript", "Vercel"],
     githubUrl: "https://github.com/michelkalo3-cell/Point-",
     liveUrl: "https://point-amber-eight.vercel.app",
+    previewImage: "/project-previews/point-amber-eight.png",
     accentGradient: "from-orange-500/25 via-yellow-500/10 to-[#161616]",
   },
   {

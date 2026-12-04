@@ -108,13 +108,22 @@ export function ProjectsSection() {
                   project.accentGradient
                 )}
               >
+                {project.previewImage && (
+                  <img
+                    src={project.previewImage}
+                    alt={`Capture du site ${project.title}`}
+                    className="absolute inset-0 h-full w-full object-cover object-top opacity-80 transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                )}
+                {project.previewImage && <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/30" />}
                 <div className="flex items-center justify-between gap-2">
-                  <span className="rounded-full border border-white/15 bg-black/40 px-2.5 py-0.5 text-[11px] font-semibold text-white backdrop-blur-sm">
+                  <span className="relative z-[1] rounded-full border border-white/15 bg-black/50 px-2.5 py-0.5 text-[11px] font-semibold text-white backdrop-blur-sm">
                     {project.badge}
                   </span>
 
                   {project.liveUrl && (
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/35 bg-emerald-500/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
+                    <span className="relative z-[1] inline-flex items-center gap-1.5 rounded-full border border-emerald-500/35 bg-emerald-500/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
                       <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
                       LIVE
                     </span>
@@ -122,7 +131,7 @@ export function ProjectsSection() {
                 </div>
 
                 {project.liveUrl ? (
-                  <div className="mt-3 rounded-xl border border-white/15 bg-[#0D0D0D]/85 p-3 shadow-lg backdrop-blur-md">
+                  <div className="relative z-[1] mt-3 rounded-xl border border-white/15 bg-[#0D0D0D]/85 p-3 shadow-lg backdrop-blur-md">
                     <div className="mb-2 flex items-center gap-2 border-b border-white/10 pb-2">
                       <span className="h-2 w-2 rounded-full bg-red-400/80" />
                       <span className="h-2 w-2 rounded-full bg-amber-400/80" />

@@ -136,22 +136,35 @@ export function SitePreviewModal({ project, onClose }: SitePreviewModalProps) {
             </div>
           )}
 
-          <iframe
-            src={project.liveUrl}
-            title={`Prévisualisation de ${project.title}`}
-            onLoad={() => setLoading(false)}
-            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-            className={cn(
-              "h-full rounded-xl border border-white/10 bg-white transition-all duration-300",
-              viewport === "mobile" ? "w-full max-w-[390px]" : "w-full"
-            )}
-          />
+          {project.previewImage ? (
+            <img
+              src={project.previewImage}
+              alt={`Capture du site ${project.title}`}
+              onLoad={() => setLoading(false)}
+              onError={() => setLoading(false)}
+              className={cn(
+                "h-full rounded-xl border border-white/10 bg-white object-contain transition-all duration-300",
+                viewport === "mobile" ? "w-full max-w-[390px]" : "w-full"
+              )}
+            />
+          ) : (
+            <iframe
+              src={project.liveUrl}
+              title={`Prévisualisation de ${project.title}`}
+              onLoad={() => setLoading(false)}
+              sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+              className={cn(
+                "h-full rounded-xl border border-white/10 bg-white transition-all duration-300",
+                viewport === "mobile" ? "w-full max-w-[390px]" : "w-full"
+              )}
+            />
+          )}
         </div>
 
         {/* Fallback Footer Note */}
         <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-[#18181b] px-4 py-2 text-xs text-neutral-400">
           <span>
-            Certains sites désactivent l’aperçu intégré.
+            {project.previewImage ? "Capture du site · Ouvre le site pour le parcourir." : "Certains sites désactivent l’aperçu intégré."}
           </span>
           <span className="font-mono text-neutral-500">{project.repoName}</span>
         </div>

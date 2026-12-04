@@ -1,8 +1,16 @@
 import * as React from "react";
 import emailjs from "@emailjs/browser";
-import { Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const contactLinks = [
+  { label: "Email", value: "contact@charamou.dev", href: "mailto:contact@charamou.dev", Icon: Mail, color: "from-orange-500 to-amber-500" },
+  { label: "Téléphone", value: "+225 05 08 25 48 99", href: "tel:+2250508254899", Icon: Phone, color: "from-emerald-500 to-green-600" },
+  { label: "WhatsApp", value: "+225 05 08 25 48 99", href: "https://wa.me/2250508254899", Icon: MessageCircle, color: "from-green-500 to-emerald-700" },
+  { label: "Localisation", value: "Daloa — Côte d’Ivoire 🇨🇮", href: undefined, Icon: MapPin, color: "from-amber-500 to-orange-500" },
+  { label: "LinkedIn", value: "linkedin.com/in/michel-kalo", href: "https://www.linkedin.com/in/michel-kalo", Icon: Linkedin, color: "from-sky-600 to-blue-700" },
+  { label: "GitHub", value: "michelkalo3-cell", href: "https://github.com/michelkalo3-cell", Icon: Github, color: "from-neutral-700 to-neutral-500" },
+];
 
 export function ContactSection() {
   const formRef = React.useRef<HTMLFormElement>(null);
@@ -46,29 +54,36 @@ export function ContactSection() {
   }
 
   return (
-    <section id="contact" className="relative z-10 bg-[#0D0D0D] py-24">
-      <div className="mx-auto grid max-w-6xl gap-12 px-6 md:grid-cols-[0.8fr_1.2fr]">
-        <div>
-          <span className="mb-3 inline-block rounded-full border border-orange-500/25 bg-orange-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#FF8C00]">Parlons de votre projet</span>
-          <h2 className="font-syne text-3xl font-extrabold text-white md:text-4xl">Me <span className="text-gradient-orange">contacter</span></h2>
-          <p className="mt-4 max-w-md leading-relaxed text-neutral-400">Décrivez votre besoin : site web, application mobile ou intégration IA. Je vous répondrai rapidement.</p>
-          <div className="mt-8 space-y-4 text-sm text-neutral-300">
-            <p className="flex items-center gap-3"><MapPin className="h-4 w-4 text-[#FF8C00]" /> Daloa, Côte d’Ivoire · Remote</p>
-            <a className="flex items-center gap-3 hover:text-[#FF8C00]" href="mailto:contact@charamou.dev"><Mail className="h-4 w-4 text-[#FF8C00]" /> contact@charamou.dev</a>
-            <a className="flex items-center gap-3 hover:text-[#FF8C00]" href="tel:+2250508254899"><Phone className="h-4 w-4 text-[#FF8C00]" /> +225 05 08 25 48 99</a>
-            <a className="flex items-center gap-3 hover:text-[#FF8C00]" href="https://wa.me/2250508254899" target="_blank" rel="noopener noreferrer"><MessageCircle className="h-4 w-4 text-[#FF8C00]" /> Écrire sur WhatsApp</a>
+    <section id="contact" className="relative z-10 bg-gradient-to-b from-[#111] to-[#0D0D0D] py-24">
+      <div className="mx-auto max-w-6xl px-6">
+        <header className="mb-12 text-center">
+          <span className="mb-3 inline-block rounded-full border border-orange-500/25 bg-orange-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#FF8C00]">Parlons-en</span>
+          <h2 className="font-syne text-3xl font-extrabold text-white md:text-4xl"><span className="text-gradient-orange">Contactez</span>-moi</h2>
+          <p className="mt-3 text-neutral-400">Un projet web, mobile ou IA ? Discutons-en.</p>
+        </header>
+
+        <div className="grid items-start gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
+          <div className="flex flex-col gap-3">
+            {contactLinks.map(({ label, value, href, Icon, color }) => {
+              const contents = <><span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${color} text-white shadow-lg`}><Icon className="h-5 w-5" /></span><span className="min-w-0"><span className="mb-0.5 block text-[11px] font-semibold uppercase tracking-wider text-neutral-500">{label}</span><span className="block truncate text-sm text-neutral-100">{value}</span></span></>;
+              return href ? <a key={label} className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#151515] p-4 backdrop-blur transition hover:translate-x-1 hover:border-orange-500/30 hover:shadow-lg hover:shadow-black/20" href={href} target={href.startsWith("http") ? "_blank" : undefined} rel={href.startsWith("http") ? "noopener noreferrer" : undefined}>{contents}</a> : <div key={label} className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#151515] p-4">{contents}</div>;
+            })}
+          </div>
+
+          <div className="rounded-3xl border border-white/10 bg-[#151515] p-6 shadow-xl shadow-black/20 sm:p-9">
+            <div className="mb-7"><h3 className="font-syne text-xl font-bold text-white">Envoyer un message</h3><p className="mt-1 text-sm text-neutral-500">Je réponds sous 24h</p></div>
+            <form ref={formRef} noValidate onSubmit={handleSubmit} className="space-y-5">
+              <div className="grid gap-5 sm:grid-cols-2">
+                <label className="space-y-2 text-sm text-neutral-300">Votre nom<input name="name" autoComplete="name" placeholder="Ex. : Kouassi Amani" className="w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-white outline-none transition focus:border-orange-500/50 focus:bg-orange-500/[0.04] focus:ring-2 focus:ring-orange-500/10" /></label>
+                <label className="space-y-2 text-sm text-neutral-300">Votre email<input name="email" type="email" autoComplete="email" placeholder="nom@exemple.com" className="w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-white outline-none transition focus:border-orange-500/50 focus:bg-orange-500/[0.04] focus:ring-2 focus:ring-orange-500/10" /></label>
+              </div>
+              <label className="block space-y-2 text-sm text-neutral-300">Sujet<input name="subject" placeholder="Ex. : Développement d’une app Android" className="w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-white outline-none transition focus:border-orange-500/50 focus:bg-orange-500/[0.04] focus:ring-2 focus:ring-orange-500/10" /></label>
+              <label className="block space-y-2 text-sm text-neutral-300">Votre message<textarea name="message" rows={5} placeholder="Décrivez votre projet…" className="w-full resize-y rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-white outline-none transition focus:border-orange-500/50 focus:bg-orange-500/[0.04] focus:ring-2 focus:ring-orange-500/10" /></label>
+              {feedback && <p role="status" aria-live="polite" className="text-sm text-[#FFB347]">{feedback}</p>}
+              <button type="submit" disabled={sending} className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#FF6B00] to-[#FF8C00] px-6 py-3.5 font-semibold text-[#0D0D0D] shadow-lg shadow-orange-500/15 transition hover:-translate-y-0.5 hover:shadow-orange-500/25 disabled:opacity-60"><Send className="h-4 w-4" />{sending ? "Envoi…" : "Envoyer le message"}</button>
+            </form>
           </div>
         </div>
-        <form ref={formRef} noValidate onSubmit={handleSubmit} className="space-y-5 rounded-3xl border border-white/10 bg-[#141414] p-6 sm:p-8">
-          <div className="grid gap-5 sm:grid-cols-2">
-            <label className="space-y-2 text-sm text-neutral-300">Votre nom<input name="name" autoComplete="name" className="w-full rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-white outline-none focus:border-[#FF8C00]" /></label>
-            <label className="space-y-2 text-sm text-neutral-300">Votre email<input name="email" type="email" autoComplete="email" className="w-full rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-white outline-none focus:border-[#FF8C00]" /></label>
-          </div>
-          <label className="block space-y-2 text-sm text-neutral-300">Sujet<input name="subject" className="w-full rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-white outline-none focus:border-[#FF8C00]" /></label>
-          <label className="block space-y-2 text-sm text-neutral-300">Votre message<textarea name="message" rows={5} className="w-full resize-y rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-white outline-none focus:border-[#FF8C00]" /></label>
-          {feedback && <p role="status" aria-live="polite" className="text-sm text-[#FFB347]">{feedback}</p>}
-          <button type="submit" disabled={sending} className="inline-flex items-center gap-2 rounded-full bg-[#FF8C00] px-6 py-3 font-semibold text-[#0D0D0D] transition hover:bg-[#FFB347] disabled:opacity-60"><Send className="h-4 w-4" />{sending ? "Envoi…" : "Envoyer le message"}</button>
-        </form>
       </div>
     </section>
   );
