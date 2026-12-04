@@ -108,15 +108,15 @@ export function ProjectsSection() {
                   project.accentGradient
                 )}
               >
-                {project.previewImage && (
+                {(project.cardImage || project.previewImage) && (
                   <img
-                    src={project.previewImage}
+                    src={project.cardImage || project.previewImage}
                     alt={`Capture du site ${project.title}`}
                     className="absolute inset-0 h-full w-full object-cover object-top opacity-80 transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
                 )}
-                {project.previewImage && <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/30" />}
+                {(project.cardImage || project.previewImage) && <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/30" />}
                 <div className="flex items-center justify-between gap-2">
                   <span className="relative z-[1] rounded-full border border-white/15 bg-black/50 px-2.5 py-0.5 text-[11px] font-semibold text-white backdrop-blur-sm">
                     {project.badge}

@@ -12,6 +12,7 @@ export type ProjectItem = {
   githubUrl: string;
   liveUrl?: string;
   previewImage?: string;
+  cardImage?: string;
   accentGradient: string;
   featured?: boolean;
 };
@@ -30,6 +31,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["HTML5", "CSS3", "JavaScript", "Vercel"],
     githubUrl: "https://github.com/michelkalo3-cell/Boutique-de-parfumerie",
     liveUrl: "https://charamou.vercel.app",
+    cardImage: "/project-previews/charamou-parfumerie.png",
     accentGradient: "from-orange-500/30 via-amber-500/15 to-[#161616]",
     featured: true,
   },
@@ -46,6 +48,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["HTML5", "CSS3", "JavaScript", "Vercel"],
     githubUrl: "https://github.com/michelkalo3-cell/jus-mouna",
     liveUrl: "https://jus-mouna.vercel.app",
+    cardImage: "/project-previews/jus-mouna.png",
     accentGradient: "from-emerald-500/25 via-orange-500/10 to-[#161616]",
     featured: true,
   },
@@ -62,6 +65,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["HTML5", "CSS3", "E-Commerce", "Custom Domain"],
     githubUrl: "https://github.com/michelkalo3-cell/e-commerce",
     liveUrl: "https://melxha-shop-nu.vercel.app/",
+    cardImage: "/project-previews/melxha-shop.png",
     accentGradient: "from-amber-500/25 via-rose-500/10 to-[#161616]",
   },
   {
@@ -78,6 +82,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: "https://github.com/michelkalo3-cell/richard-kreme",
     liveUrl: "https://richard-kreme.vercel.app",
     previewImage: "/project-previews/richard-kreme.png",
+    cardImage: "/project-previews/richard-kreme.png",
     accentGradient: "from-sky-500/25 via-indigo-500/10 to-[#161616]",
   },
   {
@@ -94,6 +99,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: "https://github.com/michelkalo3-cell/Point-",
     liveUrl: "https://point-amber-eight.vercel.app",
     previewImage: "/project-previews/point-amber-eight.png",
+    cardImage: "/project-previews/point-amber-eight.png",
     accentGradient: "from-orange-500/25 via-yellow-500/10 to-[#161616]",
   },
   {
@@ -109,6 +115,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["HTML5", "CSS3", "Design", "Netlify"],
     githubUrl: "https://github.com/michelkalo3-cell/Site-publicitaire-",
     liveUrl: "https://c-adesign.netlify.app/",
+    cardImage: "/project-previews/ca-design.png",
     accentGradient: "from-purple-500/25 via-orange-500/10 to-[#161616]",
   },
   {
@@ -124,6 +131,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["React", "TypeScript", "Tailwind", "shadcn"],
     githubUrl: "https://github.com/michelkalo3-cell/portfolio_final",
     liveUrl: "https://kalomichel.netlify.app",
+    cardImage: "/project-previews/portfolio-charamou.png",
     accentGradient: "from-orange-500/35 via-orange-600/15 to-[#161616]",
   },
   {
