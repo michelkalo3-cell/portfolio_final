@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 6%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 6%;
+    --primary: 33 100% 50%;
+    --primary-foreground: 0 0% 5%;
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 42%;
+    --accent: 33 100% 50%;
+    --accent-foreground: 0 0% 5%;
+    --border: 0 0% 88%;
+    --orange: #FF8C00;
+    --orange2: #FF6B00;
+    --orange3: #FFB347;
+  }
+
+  .dark {
+    --background: 0 0% 5.1%;
+    --foreground: 0 0% 94.1%;
+    --card: 0 0% 8.6%;
+    --card-foreground: 0 0% 94.1%;
+    --primary: 33 100% 50%;
+    --primary-foreground: 0 0% 5.1%;
+    --secondary: 0 0% 11%;
+    --secondary-foreground: 0 0% 94.1%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 33 100% 50%;
+    --accent-foreground: 0 0% 5.1%;
+    --border: 0 0% 100% / 0.08;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #0D0D0D;
+    color: #F0F0F0;
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0D0D;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #FF8C00, #FF6B00);
+  border-radius: 3px;
+}
+
+.text-gradient-orange {
+  background: linear-gradient(135deg, #FF6B00 0%, #FF8C00 50%, #FFB347 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes blink-caret {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}
+
+.animate-caret {
+  animation: blink-caret 0.8s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
