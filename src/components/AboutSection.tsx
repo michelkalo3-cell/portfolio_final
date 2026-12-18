@@ -101,7 +101,7 @@ export function AboutSection() {
               <div className="pointer-events-none absolute -bottom-12 -left-12 h-36 w-36 rounded-full bg-orange-600/10 blur-3xl" />
 
               <div className="mb-5 flex items-center gap-4">
-                <div className="font-syne flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#C8102E] to-[#F1B434] text-base font-extrabold text-[#04101F]">
+                <div className="font-syne flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#C8102E] to-[#9E0E24] text-base font-extrabold text-white">
                   KM
                 </div>
                 <div>

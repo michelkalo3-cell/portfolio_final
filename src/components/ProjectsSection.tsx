@@ -123,8 +123,8 @@ export function ProjectsSection() {
                   </span>
 
                   {project.liveUrl && (
-                    <span className="relative z-[1] inline-flex items-center gap-1.5 rounded-full border border-emerald-500/35 bg-emerald-500/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
-                      <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+                    <span className="relative z-[1] inline-flex items-center gap-1.5 rounded-full border border-[#34D399]/50 bg-[#041E42]/75 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#6EE7B7] backdrop-blur-sm">
+                      <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#34D399]" />
                       LIVE
                     </span>
                   )}
@@ -195,7 +195,7 @@ export function ProjectsSection() {
                       <button
                         type="button"
                         onClick={() => setPreviewProject(project)}
-                        className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#C8102E] to-[#F1B434] px-3.5 py-1.5 text-xs font-semibold text-[#04101F] transition-transform hover:-translate-y-0.5"
+                        className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#C8102E] to-[#9E0E24] px-3.5 py-1.5 text-xs font-semibold text-white transition-transform hover:-translate-y-0.5"
                       >
                         <Eye className="h-3.5 w-3.5" />
                         Prévisualiser

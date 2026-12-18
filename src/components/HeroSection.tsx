@@ -115,7 +115,7 @@ export function HeroSection() {
           <div className="mb-6 flex flex-wrap justify-center gap-3.5 lg:justify-start">
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C8102E] to-[#F1B434] px-7 py-3.5 text-sm font-semibold text-[#04101F] shadow-[0_4px_24px_rgba(241,180,52,0.3)] transition-all hover:-translate-y-0.5 hover:shadow-[0_8px_36px_rgba(241,180,52,0.45)]"
+              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C8102E] to-[#9E0E24] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_4px_24px_rgba(200,16,46,0.28)] transition-all hover:-translate-y-0.5 hover:shadow-[0_8px_36px_rgba(200,16,46,0.4)]"
             >
               <Send className="h-4 w-4" />
               Me contacter

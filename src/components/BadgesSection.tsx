@@ -69,7 +69,7 @@ export function BadgesSection() {
               key={cert.id}
               className="flex items-start gap-4 rounded-2xl border border-orange-500/30 bg-gradient-to-br from-orange-500/10 to-[#FFFFFF] p-5"
             >
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#C8102E] to-[#F1B434] text-[#04101F]">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#C8102E] to-[#9E0E24] text-white">
                 <Award className="h-6 w-6" />
               </div>
               <div className="min-w-0 flex-1">

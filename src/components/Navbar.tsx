@@ -49,9 +49,9 @@ export function Navbar() {
       )}
     >
       <div className="flex h-6 items-center justify-center gap-2 bg-gradient-to-r from-[#C8102E] via-[#046A38] to-[#C8102E] text-[10px] font-semibold uppercase tracking-[0.22em] text-[#FBF7F0]">
-        <span className="festive-twinkle text-[#A86E00]">✦</span>
+        <span className="festive-twinkle text-[#FFD86B]">✦</span>
         Joyeux Noël · Bonne année 2027
-        <span className="festive-twinkle text-[#A86E00]" style={{ animationDelay: "-0.9s" }}>✦</span>
+        <span className="festive-twinkle text-[#FFD86B]" style={{ animationDelay: "-0.9s" }}>✦</span>
       </div>
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a

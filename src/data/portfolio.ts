@@ -42,7 +42,7 @@ export const SKILLS: SkillItem[] = [
     title: "Frontend Web",
     level: 88,
     iconName: "laptop",
-    accentClass: "from-[#F1B434] to-[#C8102E] text-[#04101F]",
+    accentClass: "from-[#C8102E] to-[#9E0E24] text-white",
     badges: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind", "shadcn/ui"],
   },
   {
@@ -82,7 +82,7 @@ export const SKILLS: SkillItem[] = [
     title: "UI/UX & Design",
     level: 85,
     iconName: "palette",
-    accentClass: "from-[#F1B434] to-[#C8102E] text-[#04101F]",
+    accentClass: "from-[#C8102E] to-[#9E0E24] text-white",
     badges: ["Figma", "shadcn/ui", "21st.dev", "HeroUI", "Canva"],
   },
 ];
