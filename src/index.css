@@ -4,38 +4,49 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 6%;
+    --background: 40 60% 98%;
+    --foreground: 225 70% 12%;
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 6%;
-    --primary: 33 100% 50%;
-    --primary-foreground: 0 0% 5%;
-    --secondary: 0 0% 95%;
-    --secondary-foreground: 0 0% 10%;
-    --muted: 0 0% 94%;
-    --muted-foreground: 0 0% 42%;
-    --accent: 33 100% 50%;
-    --accent-foreground: 0 0% 5%;
-    --border: 0 0% 88%;
-    --orange: #FF8C00;
-    --orange2: #FF6B00;
-    --orange3: #FFB347;
+    --card-foreground: 225 70% 12%;
+    --primary: 45 86% 45%;
+    --primary-foreground: 40 60% 98%;
+    --secondary: 40 40% 95%;
+    --secondary-foreground: 225 40% 20%;
+    --muted: 40 30% 94%;
+    --muted-foreground: 225 20% 42%;
+    --accent: 45 86% 45%;
+    --accent-foreground: 40 60% 98%;
+    --border: 225 40% 20% / 0.12;
+
+    /* Palette fêtes de fin d'année */
+    --xmas-red: #c8102e;
+    --xmas-cherry: #d4423e;
+    --xmas-green: #046a38;
+    --xmas-holly: #1e792c;
+    --xmas-gold: #f1b434;
+    --xmas-snow: #fbf7f0;
+    --xmas-night: #041e42;
+
+    /* Alias conservés pour compatibilité */
+    --orange: #f1b434;
+    --orange2: #c8102e;
+    --orange3: #ffd86b;
   }
 
   .dark {
-    --background: 0 0% 5.1%;
-    --foreground: 0 0% 94.1%;
-    --card: 0 0% 8.6%;
-    --card-foreground: 0 0% 94.1%;
-    --primary: 33 100% 50%;
-    --primary-foreground: 0 0% 5.1%;
-    --secondary: 0 0% 11%;
-    --secondary-foreground: 0 0% 94.1%;
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 64%;
-    --accent: 33 100% 50%;
-    --accent-foreground: 0 0% 5.1%;
-    --border: 0 0% 100% / 0.08;
+    --background: 225 70% 6%;
+    --foreground: 40 60% 96%;
+    --card: 220 65% 10%;
+    --card-foreground: 40 60% 96%;
+    --primary: 45 86% 58%;
+    --primary-foreground: 225 70% 8%;
+    --secondary: 222 60% 13%;
+    --secondary-foreground: 40 60% 96%;
+    --muted: 222 55% 15%;
+    --muted-foreground: 40 20% 70%;
+    --accent: 45 86% 58%;
+    --accent-foreground: 225 70% 8%;
+    --border: 40 60% 96% / 0.08;
   }
 }
 
@@ -47,8 +58,9 @@
     scroll-behavior: smooth;
   }
   body {
-    background-color: #0D0D0D;
-    color: #F0F0F0;
+    background-color: #fbf7f0;
+    background-image: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(4, 30, 66, 0.06), transparent 70%);
+    color: #0b2141;
     font-family: 'DM Sans', sans-serif;
   }
 }
@@ -57,16 +69,17 @@
   width: 5px;
 }
 ::-webkit-scrollbar-track {
-  background: #0D0D0D;
+  background: #fbf7f0;
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #FF8C00, #FF6B00);
+  background: linear-gradient(180deg, #f1b434, #c8102e);
   border-radius: 3px;
 }
 
 .text-gradient-orange {
-  background: linear-gradient(135deg, #FF6B00 0%, #FF8C00 50%, #FFB347 100%);
+  background: linear-gradient(135deg, #c8102e 0%, #a86e00 55%, #046a38 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -79,10 +92,71 @@
   animation: blink-caret 0.8s step-end infinite;
 }
 
+/* ---------------------------- Animations fêtes ---------------------------- */
+@keyframes festive-snowfall {
+  0% { transform: translate3d(0, -14vh, 0) rotate(0deg); }
+  50% { transform: translate3d(var(--drift, 20px), 50vh, 0) rotate(180deg); }
+  100% { transform: translate3d(0, 112vh, 0) rotate(360deg); }
+}
+
+.festive-snow > svg {
+  will-change: transform;
+  animation: festive-snowfall linear infinite;
+}
+
+@keyframes festive-twinkle {
+  0%, 100% { opacity: 0.3; box-shadow: 0 0 3px currentColor; }
+  50% { opacity: 1; box-shadow: 0 0 12px 3px currentColor; }
+}
+
+.festive-twinkle {
+  animation: festive-twinkle 1.8s ease-in-out infinite;
+}
+
+.festive-garland {
+  align-items: flex-start;
+  justify-content: space-around;
+  padding: 0 3%;
+  border-bottom: 2px dashed rgba(241, 180, 52, 0.35);
+}
+
+.festive-bulb {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: currentColor;
+  animation: festive-twinkle 1.6s ease-in-out infinite;
+}
+
+.festive-bulb::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  width: 1px;
+  height: 10px;
+  background: rgba(241, 180, 52, 0.5);
+}
+
+@keyframes festive-swing {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(7deg); }
+}
+
+.festive-swing {
+  transform-origin: 50% 0;
+  animation: festive-swing 4.2s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+  .festive-snow, .festive-garland {
+    display: none;
   }
 }

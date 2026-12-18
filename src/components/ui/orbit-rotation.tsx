@@ -13,6 +13,8 @@ export type OrbitRotationProps = {
   icons: OrbitIconItem[];
   centerIcon?: OrbitIconItem;
   centerElement?: React.ReactNode;
+  /** Masque le disque central (utile quand une scène 3D occupe le centre). */
+  hideCenter?: boolean;
   orbitCount?: number;
   orbitGap?: number;
   size?: "sm" | "md" | "lg";
@@ -29,6 +31,7 @@ export function OrbitRotation({
   icons,
   centerIcon,
   centerElement,
+  hideCenter = false,
   orbitCount = 3,
   orbitGap = 5.5,
   size = "md",
@@ -87,7 +90,7 @@ export function OrbitRotation({
                   key={`${item.name}-${iconIdx}`}
                   title={item.name}
                   aria-label={item.name}
-                  className="pointer-events-auto absolute flex items-center justify-center rounded-full border border-white/10 bg-[#161616]/95 shadow-[0_0_18px_rgba(255,140,0,0.16)] backdrop-blur-md transition-transform hover:scale-110 hover:border-orange-500/50"
+                  className="pointer-events-auto absolute flex items-center justify-center rounded-full border border-[#041E42]/10 bg-[#FFFFFF]/95 shadow-[0_0_18px_rgba(241,180,52,0.16)] backdrop-blur-md transition-transform hover:scale-110 hover:border-orange-500/50"
                   style={{
                     width: cfg.iconBox,
                     height: cfg.iconBox,
@@ -114,19 +117,21 @@ export function OrbitRotation({
       })}
 
       {/* Center node */}
-      <div
-        className="relative z-10 flex items-center justify-center overflow-hidden rounded-full border-2 border-orange-500/45 bg-[#121214] shadow-[0_0_0_8px_rgba(255,140,0,0.06),0_20px_50px_rgba(0,0,0,0.65)]"
-        style={{ width: cfg.center, height: cfg.center }}
-      >
-        {centerElement
-          ? centerElement
-          : centerIcon && (
-              <centerIcon.Icon
-                className={cn("h-10 w-10 text-orange-400", centerIcon.colorClassName)}
-                aria-label={centerIcon.name}
-              />
-            )}
-      </div>
+      {!hideCenter && (
+        <div
+          className="relative z-10 flex items-center justify-center overflow-hidden rounded-full border-2 border-orange-500/45 bg-[#FFFFFF] shadow-[0_0_0_8px_rgba(241,180,52,0.06),0_20px_50px_rgba(4,30,66,0.18)]"
+          style={{ width: cfg.center, height: cfg.center }}
+        >
+          {centerElement
+            ? centerElement
+            : centerIcon && (
+                <centerIcon.Icon
+                  className={cn("h-10 w-10 text-orange-400", centerIcon.colorClassName)}
+                  aria-label={centerIcon.name}
+                />
+              )}
+        </div>
+      )}
     </div>
   );
 }

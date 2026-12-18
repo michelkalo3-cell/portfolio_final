@@ -48,7 +48,7 @@ export function ParticleBackground() {
         }
         ctx!.beginPath();
         ctx!.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx!.fillStyle = `rgba(255,140,0,${p.a})`;
+        ctx!.fillStyle = `rgba(241,180,52,${p.a})`;
         ctx!.fill();
       }
       for (let i = 0; i < N; i++) {
@@ -60,7 +60,7 @@ export function ParticleBackground() {
             ctx!.beginPath();
             ctx!.moveTo(particles[i].x, particles[i].y);
             ctx!.lineTo(particles[j].x, particles[j].y);
-            ctx!.strokeStyle = `rgba(255,140,0,${0.1 * (1 - d / 115)})`;
+            ctx!.strokeStyle = `rgba(241,180,52,${0.1 * (1 - d / 115)})`;
             ctx!.lineWidth = 0.6;
             ctx!.stroke();
           }

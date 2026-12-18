@@ -14,5 +14,8 @@ export default defineConfig({
     globals: true,
     setupFiles: "./src/test/setup.ts",
     css: true,
+    // Les tests d'intégration rendent la page entière sous jsdom ; le délai
+    // par défaut (5 s) est trop court quand plusieurs workers tournent.
+    testTimeout: 15000,
   },
 });

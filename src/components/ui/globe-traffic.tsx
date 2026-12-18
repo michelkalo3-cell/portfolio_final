@@ -386,8 +386,8 @@ export function GlobeTraffic({
             dot: [215, 195, 175],
             ocean0: "rgba(38,24,14,.58)",
             ocean1: "rgba(10,10,12,0)",
-            rim: "rgba(255,140,0,.35)",
-            atmo: "rgba(255,140,0,",
+            rim: "rgba(241,180,52,.35)",
+            atmo: "rgba(241,180,52,",
             label: "rgba(250,242,232,.92)",
             sub: "rgba(250,242,232,.5)",
           }
@@ -396,7 +396,7 @@ export function GlobeTraffic({
             ocean0: "rgba(245,234,220,.9)",
             ocean1: "rgba(255,255,255,0)",
             rim: "rgba(230,115,0,.28)",
-            atmo: "rgba(255,140,0,",
+            atmo: "rgba(241,180,52,",
             label: "rgba(20,24,34,.9)",
             sub: "rgba(20,24,34,.5)",
           };
@@ -672,7 +672,7 @@ export function GlobeTraffic({
 
   const css = `
 .${sc}{--bg:#ffffff;--card:#ffffff;--bd:rgba(0,0,0,.08);--tx:#14161b;--tx2:rgba(20,22,27,.62);--tx3:rgba(20,22,27,.4);--hv:rgba(0,0,0,.04);color:var(--tx)}
-.dark .${sc},.${sc}.dark{--bg:#121214;--card:rgba(255,255,255,.03);--bd:rgba(255,140,0,.16);--tx:#f3f3f5;--tx2:rgba(243,243,245,.72);--tx3:rgba(243,243,245,.46);--hv:rgba(255,140,0,.08)}
+.dark .${sc},.${sc}.dark{--bg:#FFFFFF;--card:rgba(255,255,255,.03);--bd:rgba(4,30,66,.12);--tx:#0B2141;--tx2:rgba(11,33,65,.75);--tx3:rgba(11,33,65,.55);--hv:rgba(4,30,66,.05)}
 @keyframes ${sc}-pulse{0%,100%{opacity:1}50%{opacity:.35}}
 .${sc} .gt-pulse{animation:${sc}-pulse 1.4s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){.${sc} *{animation-duration:1ms!important}}
@@ -699,7 +699,7 @@ export function GlobeTraffic({
           className="pointer-events-none absolute inset-0"
           style={{
             background:
-              "radial-gradient(60% 70% at 35% 50%, rgba(255,140,0,.09), transparent 70%)",
+              "radial-gradient(60% 70% at 35% 50%, rgba(241,180,52,.09), transparent 70%)",
           }}
         />
       )}

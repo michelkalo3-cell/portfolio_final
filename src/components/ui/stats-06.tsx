@@ -14,52 +14,52 @@ export function Stats() {
         <span className="mb-3 inline-block rounded-full border border-orange-500/25 bg-orange-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-orange-400">
           Impact &amp; Résultats
         </span>
-        <h2 className="font-syne text-balance text-center text-3xl font-extrabold tracking-tight text-white md:text-4xl">
+        <h2 className="font-syne text-balance text-center text-3xl font-extrabold tracking-tight text-[#0B2141] md:text-4xl">
           Des chiffres qui <span className="text-gradient-orange">comptent</span>
         </h2>
-        <p className="mt-3 text-pretty text-center text-base text-neutral-400 md:text-lg">
+        <p className="mt-3 text-pretty text-center text-base text-[#5A687C] md:text-lg">
           Un aperçu concret de mes livraisons web, mobiles et certifications vérifiées
         </p>
       </div>
 
       <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
-        <div className="rounded-2xl border border-orange-500/25 bg-[#161616] p-6 py-7 transition-colors hover:border-orange-500/50">
+        <div className="rounded-2xl border border-orange-500/25 bg-[#FFFFFF] p-6 py-7 transition-colors hover:border-orange-500/50">
           <MonitorSmartphone className="mb-6 h-9 w-9 stroke-[1.75px] text-orange-400" />
-          <span className="font-syne text-5xl font-bold text-white">2+</span>
-          <p className="mt-3 text-base text-neutral-300">
+          <span className="font-syne text-5xl font-bold text-[#0B2141]">2+</span>
+          <p className="mt-3 text-base text-[#46566D]">
             Ans d&apos;expérience terrain &amp; freelance
           </p>
         </div>
 
-        <div className="rounded-2xl border border-emerald-500/25 bg-[#161616] p-6 py-7 transition-colors hover:border-emerald-500/50">
+        <div className="rounded-2xl border border-emerald-500/25 bg-[#FFFFFF] p-6 py-7 transition-colors hover:border-emerald-500/50">
           <FastForward className="mb-6 h-9 w-9 stroke-[1.75px] text-emerald-400" />
-          <span className="font-syne text-5xl font-bold text-white">15+</span>
-          <p className="mt-3 text-base text-neutral-300">
+          <span className="font-syne text-5xl font-bold text-[#0B2141]">15+</span>
+          <p className="mt-3 text-base text-[#46566D]">
             Projets conçus (Web, Android &amp; IA)
           </p>
         </div>
 
-        <div className="row-span-2 flex flex-col overflow-hidden rounded-2xl border border-orange-500/35 bg-gradient-to-b from-orange-500/15 via-[#181310] to-[#161616] p-6 py-7 pb-0">
+        <div className="row-span-2 flex flex-col overflow-hidden rounded-2xl border border-orange-500/35 bg-gradient-to-b from-orange-500/15 via-[#F8F3EA] to-[#FFFFFF] p-6 py-7 pb-0">
           <HeartHandshake className="mb-6 h-9 w-9 stroke-[1.75px] text-orange-400" />
-          <span className="font-syne text-5xl font-bold text-white">100%</span>
-          <p className="mb-2 mt-3 text-base text-neutral-200">
+          <span className="font-syne text-5xl font-bold text-[#0B2141]">100%</span>
+          <p className="mb-2 mt-3 text-base text-[#3A4B63]">
             Engagement qualité pour les PME &amp; clients remote
           </p>
           <PersonalGoalsIllustration className="mt-auto -mb-2 h-auto w-full" />
         </div>
 
-        <div className="rounded-2xl border border-amber-500/25 bg-[#161616] p-6 py-7 transition-colors hover:border-amber-500/50">
+        <div className="rounded-2xl border border-amber-500/25 bg-[#FFFFFF] p-6 py-7 transition-colors hover:border-amber-500/50">
           <Award className="mb-6 h-9 w-9 stroke-[1.75px] text-amber-400" />
-          <span className="font-syne text-5xl font-bold text-white">17</span>
-          <p className="mt-3 text-base text-neutral-300">
+          <span className="font-syne text-5xl font-bold text-[#0B2141]">17</span>
+          <p className="mt-3 text-base text-[#46566D]">
             Badges Credly &amp; certificats IA vérifiés
           </p>
         </div>
 
-        <div className="rounded-2xl border border-sky-500/25 bg-[#161616] p-6 py-7 transition-colors hover:border-sky-500/50">
+        <div className="rounded-2xl border border-sky-500/25 bg-[#FFFFFF] p-6 py-7 transition-colors hover:border-sky-500/50">
           <Globe className="mb-6 h-9 w-9 stroke-[1.75px] text-sky-400" />
-          <span className="font-syne text-5xl font-bold text-white">7+</span>
-          <p className="mt-3 text-base text-neutral-300">
+          <span className="font-syne text-5xl font-bold text-[#0B2141]">7+</span>
+          <p className="mt-3 text-base text-[#46566D]">
             Sites déployés &amp; accessibles en ligne
           </p>
         </div>
@@ -105,19 +105,19 @@ const PersonalGoalsIllustration = (props: React.SVGProps<SVGSVGElement>) => (
     <g id="Stars">
       <path
         d="M248,50.83l5.22,10.6a2.58,2.58,0,0,0,1.93,1.39l11.69,1.7a2.56,2.56,0,0,1,1.41,4.36l-8.45,8.25a2.53,2.53,0,0,0-.74,2.26L261,91a2.56,2.56,0,0,1-3.71,2.7l-10.46-5.5a2.57,2.57,0,0,0-2.38,0L234,93.73a2.56,2.56,0,0,1-3.71-2.7l2-11.64a2.56,2.56,0,0,0-.74-2.26l-8.46-8.25a2.56,2.56,0,0,1,1.42-4.36l11.69-1.7a2.55,2.55,0,0,0,1.92-1.39l5.23-10.6A2.56,2.56,0,0,1,248,50.83Z"
-        style={{ fill: "#FF8C00" }}
+        style={{ fill: "#F1B434" }}
       />
       <path
         d="M244.65,11.4c.14,0,.26,7,.26,15.56s-.12,15.57-.26,15.57-.26-7-.26-15.57S244.51,11.4,244.65,11.4Z"
-        style={{ fill: "#FFB347" }}
+        style={{ fill: "#FFD86B" }}
       />
       <path
         d="M290.9,35.3c.08.12-7.55,5.58-17,12.2s-17.25,11.9-17.33,11.78,7.54-5.58,17-12.21S290.81,35.18,290.9,35.3Z"
-        style={{ fill: "#FFB347" }}
+        style={{ fill: "#FFD86B" }}
       />
       <path
         d="M228,57.83c-.09.1-6.73-6.06-14.81-13.76s-14.56-14-14.46-14.13S205.5,36,213.59,43.7,228.14,57.73,228,57.83Z"
-        style={{ fill: "#FFB347" }}
+        style={{ fill: "#FFD86B" }}
       />
     </g>
     <g id="Character">
@@ -157,11 +157,11 @@ const PersonalGoalsIllustration = (props: React.SVGProps<SVGSVGElement>) => (
       />
       <polygon
         points="270.5 423.46 270.28 452.5 254.61 452.69 254.77 423.6 270.5 423.46"
-        style={{ fill: "#FF8C00" }}
+        style={{ fill: "#F1B434" }}
       />
       <polygon
         points="237.63 348.11 237.42 375.97 222.39 376.16 222.54 348.24 237.63 348.11"
-        style={{ fill: "#FF8C00" }}
+        style={{ fill: "#F1B434" }}
       />
       <path
         d="M280,306.48l.23,7.07c0,1.09-.13,6.57-.25,7.65l-3.25,43.91c-.32-.13-2.21,27-2.37,36.52-.16,9.16-.93,34.08-.93,34.08H252.05l-1.44-41.26-.9-44.66-1.32-31.25Z"
@@ -173,11 +173,11 @@ const PersonalGoalsIllustration = (props: React.SVGProps<SVGSVGElement>) => (
       />
       <path
         d="M293.94,192.07c-1.29-4-17.46-27.35-17.46-27.35-6,0-11.78,7.23-11.78,7.23l11.49,24.2-12.08,11.12,13.64,16.11s8.61-10.77,11.19-14.67C294.69,200,295.22,196.09,293.94,192.07Z"
-        style={{ fill: "#FF8C00" }}
+        style={{ fill: "#F1B434" }}
       />
       <path
         d="M274,271.81c-.57-3.18-1.3-4.79-1.44-6.71-.43-5.73-.4-19.47,0-21.23.51-2.31,5.18-20.49,5.18-20.49l-1.59-14.08L256.31,206l-1.39-3.2s-13.24-3.43-21.61,1.07h0l-1.45,3.42-5.17,1.3c-.78.31-4.83,1.44-7.9,2.27a12,12,0,0,0-7.78,6.5,34.32,34.32,0,0,0-1.39,3.53c-1.37,4.06-9.25,26.5-9.6,33.34-.41,8,6.67,8.27,11,7.25s9.07-10.7,9.07-10.7l2.72,18.94a43.09,43.09,0,0,1-1.89,7.6c-2.64,7.2-6.44,21.13-6.44,21.13,1.48,4.64,6.86,12,9.68,13s21.67.19,21.67.19l5.56-14.75,5.13,15.51,26.75-4.17Z"
-        style={{ fill: "#FF8C00" }}
+        style={{ fill: "#F1B434" }}
       />
       <path
         d="M258.3,180.83c-.7,4-.56,6.06-1.22,8.72-1,4.21-3.12,7.43-6.91,9.53s-8.9,2.06-12.14-.8a11.06,11.06,0,0,1-4.19-7.21c-.34-3-1.22-8.6-1.24-11.6,0-5.42.15-10.28.15-10.28l15.46-2.81,8.8,5.24Z"
@@ -187,8 +187,8 @@ const PersonalGoalsIllustration = (props: React.SVGProps<SVGSVGElement>) => (
         d="M184.49,183.08l-9.21.42A24.8,24.8,0,0,1,164,191.13a24.34,24.34,0,0,1-30.89-16.32A25.68,25.68,0,0,1,149.36,143a24.32,24.32,0,0,1,30.88,16.33,25.77,25.77,0,0,1-.43,16.35h0Z"
         style={{ fill: "#1e1e22" }}
       />
-      <polygon points="148.88 163.02 156.22 153.71 163.56 162.9 148.88 163.02" style={{ fill: "#FF8C00" }} />
-      <polygon points="159.84 180.04 153.15 180.09 152.94 161.51 159.62 161.46 159.84 180.04" style={{ fill: "#FF8C00" }} />
+      <polygon points="148.88 163.02 156.22 153.71 163.56 162.9 148.88 163.02" style={{ fill: "#F1B434" }} />
+      <polygon points="159.84 180.04 153.15 180.09 152.94 161.51 159.62 161.46 159.84 180.04" style={{ fill: "#F1B434" }} />
     </g>
   </svg>
 );

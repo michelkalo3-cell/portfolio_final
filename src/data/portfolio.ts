@@ -42,7 +42,7 @@ export const SKILLS: SkillItem[] = [
     title: "Frontend Web",
     level: 88,
     iconName: "laptop",
-    accentClass: "from-[#FF8C00] to-[#FF6B00] text-[#0D0D0D]",
+    accentClass: "from-[#F1B434] to-[#C8102E] text-[#04101F]",
     badges: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind", "shadcn/ui"],
   },
   {
@@ -50,7 +50,7 @@ export const SKILLS: SkillItem[] = [
     title: "Mobile Android",
     level: 80,
     iconName: "smartphone",
-    accentClass: "from-[#3DDC84] to-[#00C853] text-[#0D0D0D]",
+    accentClass: "from-[#3DDC84] to-[#00C853] text-[#04101F]",
     badges: ["Kotlin", "Jetpack Compose", "Hilt/Room", "MVVM", "AdMob"],
   },
   {
@@ -58,7 +58,7 @@ export const SKILLS: SkillItem[] = [
     title: "Backend & API",
     level: 75,
     iconName: "server",
-    accentClass: "from-[#00BCD4] to-[#0097A7] text-[#0D0D0D]",
+    accentClass: "from-[#00BCD4] to-[#0097A7] text-[#04101F]",
     badges: ["Python Flask", "Node.js", "REST API", "Supabase", "PostgreSQL"],
   },
   {
@@ -66,7 +66,7 @@ export const SKILLS: SkillItem[] = [
     title: "IA & Agents",
     level: 74,
     iconName: "brain",
-    accentClass: "from-[#9C27B0] to-[#7B1FA2] text-white",
+    accentClass: "from-[#9C27B0] to-[#7B1FA2] text-[#FFFFFF]",
     badges: ["Mistral API", "Gemini API", "Claude Code", "RAG", "n8n", "CrewAI"],
   },
   {
@@ -74,7 +74,7 @@ export const SKILLS: SkillItem[] = [
     title: "Data & DevOps",
     level: 72,
     iconName: "database",
-    accentClass: "from-[#F44336] to-[#C62828] text-white",
+    accentClass: "from-[#F44336] to-[#C62828] text-[#FFFFFF]",
     badges: ["Supabase", "MySQL", "GitHub Actions", "Vercel", "Netlify", "Docker"],
   },
   {
@@ -82,7 +82,7 @@ export const SKILLS: SkillItem[] = [
     title: "UI/UX & Design",
     level: 85,
     iconName: "palette",
-    accentClass: "from-[#FF9800] to-[#E65100] text-[#0D0D0D]",
+    accentClass: "from-[#F1B434] to-[#C8102E] text-[#04101F]",
     badges: ["Figma", "shadcn/ui", "21st.dev", "HeroUI", "Canva"],
   },
 ];
@@ -129,7 +129,7 @@ export const EXPERIENCES: ExperienceItem[] = [
 export const ORBIT_TECH_ICONS: OrbitIconItem[] = [
   { Icon: FaReact, name: "React", colorClassName: "text-cyan-400" },
   { Icon: SiTypescript, name: "TypeScript", colorClassName: "text-sky-400" },
-  { Icon: SiNextdotjs, name: "Next.js", colorClassName: "text-white" },
+  { Icon: SiNextdotjs, name: "Next.js", colorClassName: "text-[#0B2141]" },
   { Icon: SiKotlin, name: "Kotlin", colorClassName: "text-purple-400" },
   { Icon: FaAndroid, name: "Android", colorClassName: "text-emerald-400" },
   { Icon: FaPython, name: "Python", colorClassName: "text-yellow-400" },
@@ -138,7 +138,7 @@ export const ORBIT_TECH_ICONS: OrbitIconItem[] = [
   { Icon: SiTailwindcss, name: "Tailwind CSS", colorClassName: "text-cyan-300" },
   { Icon: SiJetpackcompose, name: "Jetpack Compose", colorClassName: "text-emerald-300" },
   { Icon: FaDocker, name: "Docker", colorClassName: "text-blue-400" },
-  { Icon: FaGithub, name: "GitHub", colorClassName: "text-neutral-200" },
+  { Icon: FaGithub, name: "GitHub", colorClassName: "text-[#3A4B63]" },
   { Icon: FaFigma, name: "Figma", colorClassName: "text-orange-400" },
 ];
 

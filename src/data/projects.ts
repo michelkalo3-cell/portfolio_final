@@ -32,7 +32,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: "https://github.com/michelkalo3-cell/Boutique-de-parfumerie",
     liveUrl: "https://charamou.vercel.app",
     cardImage: "/project-previews/charamou-parfumerie.png",
-    accentGradient: "from-orange-500/30 via-amber-500/15 to-[#161616]",
+    accentGradient: "from-orange-500/30 via-amber-500/15 to-[#FFFFFF]",
     featured: true,
   },
   {
@@ -49,7 +49,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: "https://github.com/michelkalo3-cell/jus-mouna",
     liveUrl: "https://jus-mouna.vercel.app",
     cardImage: "/project-previews/jus-mouna.png",
-    accentGradient: "from-emerald-500/25 via-orange-500/10 to-[#161616]",
+    accentGradient: "from-emerald-500/25 via-orange-500/10 to-[#FFFFFF]",
     featured: true,
   },
   {
@@ -66,7 +66,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: "https://github.com/michelkalo3-cell/e-commerce",
     liveUrl: "https://melxha-shop-nu.vercel.app/",
     cardImage: "/project-previews/melxha-shop.png",
-    accentGradient: "from-amber-500/25 via-rose-500/10 to-[#161616]",
+    accentGradient: "from-amber-500/25 via-rose-500/10 to-[#FFFFFF]",
   },
   {
     id: "richard-kreme",
@@ -83,7 +83,7 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: "https://richard-kreme.vercel.app",
     previewImage: "/project-previews/richard-kreme.png",
     cardImage: "/project-previews/richard-kreme.png",
-    accentGradient: "from-sky-500/25 via-indigo-500/10 to-[#161616]",
+    accentGradient: "from-sky-500/25 via-indigo-500/10 to-[#FFFFFF]",
   },
   {
     id: "point-app",
@@ -100,7 +100,7 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: "https://point-amber-eight.vercel.app",
     previewImage: "/project-previews/point-amber-eight.png",
     cardImage: "/project-previews/point-amber-eight.png",
-    accentGradient: "from-orange-500/25 via-yellow-500/10 to-[#161616]",
+    accentGradient: "from-orange-500/25 via-yellow-500/10 to-[#FFFFFF]",
   },
   {
     id: "ca-design",
@@ -116,7 +116,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: "https://github.com/michelkalo3-cell/Site-publicitaire-",
     liveUrl: "https://c-adesign.netlify.app/",
     cardImage: "/project-previews/ca-design.png",
-    accentGradient: "from-purple-500/25 via-orange-500/10 to-[#161616]",
+    accentGradient: "from-purple-500/25 via-orange-500/10 to-[#FFFFFF]",
   },
   {
     id: "portfolio-charamou",
@@ -132,7 +132,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: "https://github.com/michelkalo3-cell/portfolio_final",
     liveUrl: "https://kalomichel.netlify.app",
     cardImage: "/project-previews/portfolio-charamou.png",
-    accentGradient: "from-orange-500/35 via-orange-600/15 to-[#161616]",
+    accentGradient: "from-orange-500/35 via-orange-600/15 to-[#FFFFFF]",
   },
   {
     id: "zileco-sarl",
@@ -146,7 +146,7 @@ export const PROJECTS: ProjectItem[] = [
       "Développé en TypeScript avec présentation des services IT, câblage réseau et supports digitaux.",
     tags: ["TypeScript", "React", "IT Network", "PME"],
     githubUrl: "https://github.com/michelkalo3-cell/ZILECO-sarl",
-    accentGradient: "from-blue-500/25 via-cyan-500/10 to-[#161616]",
+    accentGradient: "from-blue-500/25 via-cyan-500/10 to-[#FFFFFF]",
   },
   {
     id: "omniflow",
@@ -160,7 +160,7 @@ export const PROJECTS: ProjectItem[] = [
       "6 secteurs (Agriculture, Maquis, Restauration, Commerce, Éducation, Services Pro) avec dashboard généré par IA.",
     tags: ["Next.js", "Supabase", "Mistral", "n8n", "HeroUI"],
     githubUrl: "https://github.com/michelkalo3-cell",
-    accentGradient: "from-purple-500/25 via-orange-500/15 to-[#161616]",
+    accentGradient: "from-purple-500/25 via-orange-500/15 to-[#FFFFFF]",
     featured: true,
   },
   {
@@ -175,7 +175,7 @@ export const PROJECTS: ProjectItem[] = [
       "App Android native Kotlin/Compose + version web Flask/Supabase + version HTML offline avec AdMob et RLS.",
     tags: ["Kotlin", "Jetpack Compose", "Room", "Hilt", "Flask", "Supabase"],
     githubUrl: "https://github.com/michelkalo3-cell",
-    accentGradient: "from-orange-500/30 via-red-500/15 to-[#161616]",
+    accentGradient: "from-orange-500/30 via-red-500/15 to-[#FFFFFF]",
   },
   {
     id: "flipperclone",
@@ -189,7 +189,7 @@ export const PROJECTS: ProjectItem[] = [
       "Architecture MVVM avec Hilt, Room, Jetpack Compose (SDK 35) côté Android et 30 modules CRT terminal côté Web.",
     tags: ["Kotlin", "Compose", "BLE", "NFC", "HTML/JS", "PWA"],
     githubUrl: "https://github.com/michelkalo3-cell/fliper-apk",
-    accentGradient: "from-emerald-500/25 via-teal-500/10 to-[#161616]",
+    accentGradient: "from-emerald-500/25 via-teal-500/10 to-[#FFFFFF]",
   },
   {
     id: "auto-ivoire",
@@ -203,7 +203,7 @@ export const PROJECTS: ProjectItem[] = [
       "Parcours interactif d'entraînement aux panneaux, règles de circulation et examens blancs.",
     tags: ["EdTech", "Mobile-First", "Côte d'Ivoire"],
     githubUrl: "https://github.com/michelkalo3-cell/auto-ivoire",
-    accentGradient: "from-amber-500/25 via-emerald-500/10 to-[#161616]",
+    accentGradient: "from-amber-500/25 via-emerald-500/10 to-[#FFFFFF]",
   },
   {
     id: "assistant-ia",
@@ -217,7 +217,7 @@ export const PROJECTS: ProjectItem[] = [
       "Automatisation système, commandes vocales/textuelles et orchestration Python.",
     tags: ["Python", "IA", "Automation", "Windows"],
     githubUrl: "https://github.com/michelkalo3-cell/ASSISTANT",
-    accentGradient: "from-sky-500/25 via-purple-500/10 to-[#161616]",
+    accentGradient: "from-sky-500/25 via-purple-500/10 to-[#FFFFFF]",
   },
   {
     id: "devlab-ai",
@@ -231,7 +231,7 @@ export const PROJECTS: ProjectItem[] = [
       "Orchestration Mistral (génération de code) + Gemini (raisonnement et planification).",
     tags: ["Python", "CrewAI", "Mistral", "Gemini", "Multi-Agent"],
     githubUrl: "https://github.com/michelkalo3-cell",
-    accentGradient: "from-zinc-500/25 via-purple-500/15 to-[#161616]",
+    accentGradient: "from-zinc-500/25 via-purple-500/15 to-[#FFFFFF]",
   },
   {
     id: "site-eiafc",
@@ -245,6 +245,6 @@ export const PROJECTS: ProjectItem[] = [
       "Optimisation navigation mobile, animations GSAP/AOS, formulaires, accessibilité et SEO.",
     tags: ["HTML/CSS/JS", "jQuery", "GSAP", "Foundation CSS"],
     githubUrl: "https://github.com/michelkalo3-cell/EIAFC",
-    accentGradient: "from-blue-600/25 via-indigo-500/10 to-[#161616]",
+    accentGradient: "from-blue-600/25 via-indigo-500/10 to-[#FFFFFF]",
   },
 ];
